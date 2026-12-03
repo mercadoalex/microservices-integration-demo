@@ -27,8 +27,8 @@ Ensure that the endpoints for Service A and Service B are correctly configured i
 
 ### Example Endpoints
 
-- Service A: `http://localhost:3000/api/service-a`
-- Service B: `http://localhost:3001/api/service-b`
+- Service A: `http://localhost:3000/api/service-a/endpoint1` (GET) and `http://localhost:3000/api/service-a/endpoint2` (POST)
+- Service B: `http://localhost:3001/service-b/endpoint` (GET)
 
 ## Creating Test Cases
 
